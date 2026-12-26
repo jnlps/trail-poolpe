@@ -111,6 +111,15 @@ npm run build      # creates the zip file (needs the zip command)
 
 To add a language, add its texts to `extension/lib/i18n.js`, its name to `extension/popup.html`, and its description to `extension/_locales`.
 
+### Releasing
+
+Publishing a GitHub release submits the new version to Firefox Add-ons (see `.github/workflows/publish.yml`):
+
+1. Increase `version` in `extension/manifest.json`, then commit and push.
+2. Publish a GitHub release whose tag is that version, such as `v1.7.0`. Its notes are also used on Firefox Add-ons.
+
+The first version must be submitted by hand. The workflow then needs two repository secrets, `AMO_API_KEY` and `AMO_API_SECRET`, from the [API keys page](https://addons.mozilla.org/developers/addon/api/key/). Pre-releases are not submitted.
+
 ## Credits
 
 The sequence of Garmin Connect requests is based on [gccli](https://github.com/bpauli/gccli) by Burkhard Pauli (MIT License).
