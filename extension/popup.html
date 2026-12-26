@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trail Poolpe</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<h1><img src="icons/icon.svg" alt="" width="24" height="24"> Trail Poolpe</h1>
+<label for="device" data-i18n="defaultDevice"></label>
+<select id="device"></select>
+<button id="find" type="button" data-i18n="findDevices"></button>
+<p id="status" role="status"></p>
+<label for="departure" data-i18n="wazeDeparture"></label>
+<input id="departure" type="text" placeholder="45.764, 4.8357" autocomplete="off" aria-describedby="departure-hint">
+<p id="departure-hint" class="hint" data-i18n="wazeHint"></p>
+<p id="departure-status" role="status"></p>
+<label for="language" data-i18n="language"></label>
+<select id="language">
+  <option value="auto" data-i18n="automatic"></option>
+  <option value="en" lang="en">English</option>
+  <option value="fr" lang="fr">Français</option>
+  <option value="de" lang="de">Deutsch</option>
+</select>
+<script src="lib/i18n.js"></script>
+<script src="lib/coordinates.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

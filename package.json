@@ -1,0 +1,11 @@
+{
+  "name": "trail-poolpe",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "node tests/e2e.js",
+    "build": "mkdir -p dist && cd extension && zip -r -FS ../dist/trail-poolpe.zip ."
+  }
+}
